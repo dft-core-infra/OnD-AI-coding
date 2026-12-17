@@ -22,7 +22,12 @@ Generate PowerShell scripts, troubleshoot systems, document infrastructure—all
 
 You're an IT professional—support, network, infrastructure, maybe development. You have deep expertise in your domain. This guide helps you add a new capability: running powerful AI models locally for daily work. Generate automation scripts, troubleshoot error messages, write documentation. Practical tasks that justify the setup time.
 
-**What makes this different:** No cloud dependencies, no data leaving your organization, no monthly subscriptions. Your hardware, your models, your data.
+**What makes this different:** A properly configured local inference session can
+process prompts on your own hardware without sending them to a cloud AI service
+and does not require a monthly subscription. This is for personal or isolated
+lab experimentation with non-sensitive or synthetic data; local execution does
+not authorize use of organizational devices, accounts, or data. See
+[SECURITY.md](SECURITY.md).
 
 ---
 
@@ -31,6 +36,9 @@ You're an IT professional—support, network, infrastructure, maybe development.
 This documentation covers a specific starting-point stack for 32GB Windows 11 systems — an **inference engine** (to run models locally), a **local open-weights model**, and a **coding interface** (to connect your IDE to the running model).
 
 The [technical documentation](SETUP.md) uses a concrete example stack so instructions are copy-paste ready. The [findings](findings/README.md) reflect what participants actually validated across different hardware and tooling combinations — including alternatives to the example stack.
+
+For an experimental CLI-focused alternative on higher-memory hardware, see
+the [optional Gufo guide](guides/GUFO.md).
 
 > **16GB systems:** See sidebars throughout the documentation for smaller model alternatives that work within tighter memory constraints.
 
@@ -65,6 +73,7 @@ These are tested defaults that keep everything stable when running other softwar
 | **[QUICKSTART](QUICKSTART.md)** | Start here. Zero to running model in minimal steps. |
 | **[SETUP](SETUP.md)** | After QUICKSTART works and you want to understand what you built. |
 | **[CONFIG](CONFIG.md)** | When customizing model settings or switching between models. |
+| **[OPTIONAL GUFO](guides/GUFO.md)** | Experimental CLI alternative for higher-memory hardware; not a replacement for QUICKSTART. |
 | **[CAVEATS](CAVEATS.md)** | Reality check: honest assessment of tradeoffs, costs, and limitations. |
 | **[NOTES](NOTES.md)** | For design rationale, hardware recommendations, troubleshooting. |
 | **[USE CASES](USE_CASES.md)** | See it in action: PowerShell generation and error troubleshooting. |

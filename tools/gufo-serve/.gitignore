@@ -1,0 +1,8 @@
+.venv/
+.gufo-serve/
+__pycache__/
+*.pyc
+benchmark-results/
+source/
+*.gguf
+*.gguf.part

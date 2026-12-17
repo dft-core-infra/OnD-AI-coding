@@ -1,0 +1,4 @@
+{
+  "include": ["benchmark.py", "gufo_serve.py", "tests"],
+  "extraPaths": ["source/tools"]
+}

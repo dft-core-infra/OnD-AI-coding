@@ -25,6 +25,19 @@ This document maps Corporate hardware tiers to practical on-device AI coding cap
 
 ### Participant Findings
 
+No participant in the original cohort tested this tier. The later observation
+below is independent follow-up, not a cohort finding.
+
+### Independent Follow-up (Outside Cohort)
+
+**64 GiB Windows / AMD Radeon 890M:** A Qwen4 35B-A3B Q4 model ran through a
+locally built Gufo gfx1150 binary. A synthetic 130,027-token prompt completed
+within a 131,072-token context; the minimum observed system-wide available
+memory was 8.16 GiB. This is one subsequent hardware observation, not
+validation of the original cohort's full Tier 1 recommendation, long-context
+answer quality, or iterative IDE agent workflows. For setup and benchmark
+conditions, see the [optional Gufo guide](../guides/GUFO.md).
+
 ---
 
 ## Tier 2 - Current Gen (ThinkPad T14 Gen 6)
